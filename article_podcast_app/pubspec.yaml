@@ -1,0 +1,55 @@
+name: article_podcast
+description: Transform articles into engaging podcasts with AI-powered voices
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # HTTP & networking
+  dio: ^5.4.3+1
+  http: ^1.2.1
+
+  # HTML parsing for article scraping
+  html: ^0.15.4
+
+  # Audio playback
+  just_audio: ^0.9.36
+  audio_session: ^0.1.18
+
+  # Storage
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.3
+
+  # Utilities
+  uuid: ^4.4.0
+  intl: ^0.19.0
+
+  # UI
+  flutter_animate: ^4.5.0
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
